@@ -1,0 +1,230 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ishu Shukla | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--c1:#0ea5e9;--c2:#14b8a6;--c3:#fb923c;--bg:#f4fbff;--text:#0b1320;--soft:#475569;--bd:#dbeafe}
+    *{box-sizing:border-box;margin:0;padding:0} html{scroll-behavior:smooth}
+    body{font-family:"Plus Jakarta Sans",sans-serif;background:radial-gradient(500px 300px at 0% 0%,#0ea5e933,transparent),radial-gradient(400px 300px at 100% 20%,#14b8a629,transparent),var(--bg);color:var(--text);line-height:1.5}
+    .wrap{max-width:1100px;margin:auto;padding:0 16px}
+    h1,h2,h3,h4{font-family:"Space Grotesk",sans-serif;letter-spacing:-.02em}
+    .header{position:sticky;top:10px;z-index:40;padding-top:16px}
+    .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid var(--bd);background:#ffffffd9;backdrop-filter:blur(10px);border-radius:16px;padding:12px 14px;box-shadow:0 16px 45px -28px #0ea5e9a8}
+    .logo{font-weight:800;background:linear-gradient(90deg,var(--c1),var(--c2),var(--c3));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .nav{display:flex;gap:4px}.nav a{padding:8px 12px;border-radius:999px;color:#475569;font-weight:600;font-size:14px;text-decoration:none}.nav a:hover{background:#f0f9ff;color:#0369a1}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 16px;border-radius:999px;border:1px solid transparent;font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap}
+    .btn.p{background:linear-gradient(110deg,var(--c1),var(--c2));color:#fff;box-shadow:0 14px 30px -20px #0ea5e9f2}
+    .btn.o{background:#fff;border-color:var(--bd);color:#334155}
+    .menu{display:none;background:#fff;border:1px solid var(--bd);border-radius:10px;width:38px;height:38px;cursor:pointer}
+    .mobile{display:none;margin-top:8px;border:1px solid var(--bd);background:#fff;border-radius:14px;overflow:hidden}
+    .mobile a{display:block;padding:12px 14px;text-decoration:none;color:#334155;font-weight:600;border-bottom:1px solid #e2e8f0}.mobile a:last-child{border-bottom:none}
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;padding-top:36px}
+    .chip{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border:1px solid var(--bd);border-radius:999px;background:#f0f9ff;font-weight:700;font-size:12px;color:#0369a1}
+    h1{margin-top:12px;font-size:clamp(2rem,5.2vw,3.9rem);line-height:1.04}
+    .grad{background:linear-gradient(100deg,var(--c1),var(--c2),var(--c3));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .role{margin-top:12px;color:#0f766e;font-size:1.12rem;font-weight:700}
+    .hero p{margin-top:8px;color:#334155}
+    .actions,.meta{display:flex;flex-wrap:wrap;gap:8px}.actions{margin-top:16px}.meta{margin-top:12px}
+    .panel{border:1px solid var(--bd);background:#ffffffe6;border-radius:20px;padding:18px;box-shadow:0 20px 42px -30px #0ea5e9a8}
+    .k{display:inline-flex;gap:6px;align-items:center;padding:5px 10px;border-radius:999px;border:1px solid var(--bd);background:#f0f9ff;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#0369a1}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+    .mini{border:1px solid var(--bd);background:#f0f9ffb0;border-radius:10px;padding:10px}
+    .mini b{display:block;font-size:18px}.mini span{font-size:11px;color:#4b5563}
+    .check{display:grid;gap:6px;margin-top:12px;font-size:14px;color:#334155}.check div::before{content:"- ";color:#0f766e;font-weight:800}
+    section{padding-top:84px}
+    .title{margin-bottom:20px}.title h2{margin-top:8px;font-size:clamp(1.7rem,3.2vw,2.35rem)}.title p{margin-top:8px;color:var(--soft);max-width:700px;font-size:15px}
+    .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .card{border:1px solid var(--bd);background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 20px 42px -30px #0ea5e9a8;display:flex;flex-direction:column}
+    .card img{width:100%;height:175px;object-fit:cover}
+    .body{padding:14px;display:flex;flex-direction:column;gap:8px;height:100%}
+    .row{display:flex;justify-content:space-between;gap:8px;align-items:center}.year{font-size:12px;color:#64748b;font-weight:700}
+    .body h3{font-size:1.07rem}.body p{font-size:14px;color:#475569}
+    .tags{display:flex;flex-wrap:wrap;gap:5px}.tag{font-size:11px;border:1px solid #e2e8f0;background:#f8fafc;border-radius:7px;padding:3px 7px;font-weight:600;color:#475569}
+    .links{display:flex;gap:10px;margin-top:auto}.links a{text-decoration:none;color:#0369a1;font-size:12px;font-weight:700}
+    .skills{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .sg{display:grid;gap:12px;margin-top:12px}.sg h4{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#64748b}
+    .chips{display:flex;flex-wrap:wrap;gap:6px}.chip2{font-size:13px;border:1px solid var(--bd);background:#f0f9ff99;border-radius:999px;padding:5px 10px;color:#334155;font-weight:600}
+    .fit{display:grid;gap:8px;margin-top:12px;color:#334155;font-size:14px}.fit div::before{content:"- ";color:#0f766e}
+    .dgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+    .d{border:1px solid #e2e8f0;background:#f8fafc;border-radius:10px;padding:10px;min-height:100px}.d h4{font-size:13px}.d p{font-size:12px;color:#475569;margin-top:4px}
+    .timeline{position:relative;padding-left:28px}.linebg,.line{position:absolute;left:7px;top:0;width:4px;height:100%;border-radius:99px}
+    .linebg{background:#cbd5e1;opacity:.65}.line{background:linear-gradient(var(--c1),var(--c2),var(--c3));transform-origin:top;transform:scaleY(0);transition:transform 1s ease}
+    .line.on{transform:scaleY(1)}
+    .tlist{display:grid;gap:10px}.t{position:relative;border:1px solid var(--bd);background:#fff;border-radius:18px;padding:14px;box-shadow:0 20px 42px -30px #0ea5e9a8}
+    .t.main{border-color:#99f6e4;box-shadow:0 26px 44px -24px #14b8a666;padding:18px}.t.muted{opacity:.9}
+    .node{position:absolute;left:-26px;top:20px;width:14px;height:14px;border-radius:99px;background:var(--c1);border:2px solid #fff;box-shadow:0 0 0 0 #0ea5e933;transition:.3s}
+    .node.on{box-shadow:0 0 0 7px #0ea5e933}
+    .th{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.tb{display:inline-flex;gap:4px;align-items:center;padding:4px 8px;background:#f0f9ff;border:1px solid var(--bd);border-radius:999px;font-size:11px;color:#0369a1;font-weight:700}
+    .org{font-size:12px;color:#64748b;font-weight:700}.t h3{margin-top:6px;font-size:1.03rem}.t p{margin-top:5px;color:#475569;font-size:14px}
+    .cred{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .cl{display:grid;gap:8px;margin-top:12px}
+    .cc{border:1px solid #e2e8f0;background:#f8fafc;border-radius:12px;padding:12px;min-height:145px;display:flex;flex-direction:column;justify-content:space-between;gap:8px}
+    .ct{display:flex;gap:8px}.lb{min-width:40px;height:40px;border:1px solid var(--bd);border-radius:10px;background:#fff;color:#0369a1;font-weight:800;font-size:11px;display:inline-flex;align-items:center;justify-content:center}
+    .tt{font-size:13px;font-weight:700;color:#1e293b}.tm{font-size:11px;color:#64748b;font-weight:600;margin-top:2px}
+    .pr{display:flex;flex-wrap:wrap;gap:5px}.p2{font-size:10px;padding:3px 7px;border-radius:999px;border:1px solid #bae6fd;background:#fff;color:#0369a1;font-weight:700}
+    .ir{font-size:12px;color:#475569;display:grid;gap:4px}.ir span{font-weight:700;color:#1f2937}
+    .cert-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+    .cert-btn{display:inline-flex;align-items:center;justify-content:center;padding:7px 12px;border-radius:999px;border:1px solid var(--bd);background:#f0f9ff;color:#0369a1;font-size:12px;font-weight:700;text-decoration:none}
+    .cert-btn:hover{background:#e0f2fe}
+    .contact{position:relative}.glow{position:absolute;left:-5%;right:-5%;top:28px;height:220px;border-radius:999px;background:radial-gradient(circle,#0ea5e929,#14b8a61a,transparent 72%);filter:blur(42px);pointer-events:none}
+    .cb{position:relative;z-index:1;padding:1px;border-radius:24px;background:linear-gradient(110deg,var(--c1),var(--c2),var(--c3));box-shadow:0 24px 56px -30px #0ea5e9d9}
+    .ci{border-radius:23px;background:#fff;padding:18px;display:grid;grid-template-columns:1.2fr auto;gap:12px;align-items:center}
+    .ci h3{margin-top:8px;font-size:clamp(1.55rem,3vw,2.25rem);line-height:1.1}.ci p{margin-top:8px;color:#475569;font-size:14px}
+    .avail{margin-top:10px;display:inline-flex;gap:6px;align-items:center;padding:6px 10px;border-radius:999px;border:1px solid #bbf7d0;background:#ecfdf5;color:#047857;font-weight:700;font-size:12px}
+    .dot{width:8px;height:8px;border-radius:99px;background:#10b981}
+    .side{display:grid;gap:8px;justify-items:end}.btns{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px}
+    .info{border:1px solid #e2e8f0;background:#f8fafc;border-radius:11px;padding:10px;min-width:250px;font-size:12px;color:#334155;display:grid;gap:3px}.info span{font-weight:700;color:#0f172a}
+    .reveal{opacity:0;transform:translateY(18px);transition:.45s}.reveal.on{opacity:1;transform:translateY(0)}
+    footer{padding:54px 0 30px;text-align:center;color:#64748b;font-size:13px}
+    @media (max-width:1040px){.hero{grid-template-columns:1fr}.cards3{grid-template-columns:1fr 1fr}.ci{grid-template-columns:1fr}.side{justify-items:start}.btns{justify-content:flex-start}}
+    @media (max-width:860px){.nav{display:none}.menu{display:block}.bar .btn{display:none}.skills,.cred{grid-template-columns:1fr}}
+    @media (max-width:640px){.cards3{grid-template-columns:1fr}.dgrid{grid-template-columns:1fr}.btns .btn{width:100%}.info{min-width:100%}}
+  </style>
+</head>
+<body>
+  <div class="wrap header">
+    <div class="bar">
+      <a class="logo" href="#home">Ishu Shukla</a>
+      <nav class="nav">
+        <a href="#home">Home</a><a href="#case-studies">Case Studies</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="btn p" href="mailto:ishushukla366@gmail.com">Hire Me</a>
+      <button id="menu" class="menu">&#9776;</button>
+    </div>
+    <div id="mobile" class="mobile">
+      <a href="#home">Home</a><a href="#case-studies">Case Studies</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <section id="home" class="hero reveal">
+      <div>
+        <span class="chip">Open For Internships and Full-Time Roles</span>
+        <h1>I build practical software that turns ideas into <span class="grad">measurable impact.</span></h1>
+        <p class="role">Software Engineer (AI & Full-Stack) | BCA Student</p>
+        <p>AI-focused BCA student with hands-on experience in full-stack development, data analytics, and computer vision applications.</p>
+        <p>Skilled in building real-time dashboards, AI-based solutions, and centralized management systems using modern web technologies and databases.</p>
+        <div class="actions"><a class="btn p" href="#case-studies">View Case Studies -&gt;</a><a class="btn o" href="mailto:ishushukla366@gmail.com">Email Me</a></div>
+        <div class="meta"><span class="chip">Open to internships, projects, and collaborations</span><span class="chip">Bangalore, India</span></div>
+      </div>
+      <aside class="panel">
+        <span class="k">Recruiter Snapshot</span>
+        <h3 style="margin-top:8px;font-size:1.45rem">Proof of Work</h3>
+        <div class="grid2">
+          <div class="mini"><b>4</b><span>Projects Delivered</span></div>
+          <div class="mini"><b>5</b><span>Certifications</span></div>
+          <div class="mini"><b>4</b><span>Leadership & Training Roles</span></div>
+          <div class="mini"><b>Jun 2026</b><span>BCA Graduation</span></div>
+        </div>
+        <div class="check"><div>End-to-end product thinking</div><div>Strong frontend + database execution</div><div>Leadership and training exposure</div></div>
+      </aside>
+    </section>
+
+    <section id="case-studies" class="reveal">
+      <div class="title"><span class="k">Selected Work</span><h2>Case studies that show problem solving, not just screens.</h2><p>Each project below is framed for recruiter review: context, solution approach, technical depth, and outcomes.</p></div>
+      <div class="cards3">
+        <article class="card"><img src="ucdms.png" alt="UCDMS"><div class="body"><div class="row"><span class="chip">Full Stack</span><span class="year">2025</span></div><h3>Unified College Data Management System</h3><p>Centralized platform with role-based modules and real-time dashboards for administration.</p><div class="tags"><span class="tag">React.js</span><span class="tag">Node.js</span><span class="tag">Supabase</span><span class="tag">SQL</span></div><div class="links"><a href="https://github.com/Ishushukla366" target="_blank" rel="noopener noreferrer">GitHub -&gt;</a></div></div></article>
+        <article class="card"><img src="Voting.jpg" alt="Voting"><div class="body"><div class="row"><span class="chip">Systems</span><span class="year">2024</span></div><h3>College Online Voting Website</h3><p>Secure voting flow with registration, candidate setup, vote casting, and result validation.</p><div class="tags"><span class="tag">PHP</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Excel</span></div><div class="links"><a href="https://www.linkedin.com/posts/amarjitlsingh_webdevelopment-studentelections-phpmysql-activity-7357953628516618240-axtb?utm_source=share&utm_medium=member_desktop&rcm=ACoAADqFe1wBHhXwj_DJiiokEEf1b410NEncxus" target="_blank" rel="noopener noreferrer">LinkedIn -&gt;</a></div></div></article>
+        <article class="card"><img src="Neural Sight.png" alt="Neural Sight"><div class="body"><div class="row"><span class="chip">AI/ML</span><span class="year">2024</span></div><h3>Neural Sight - AI Visual Assistant</h3><p>Browser-based object detection with voice feedback and accessibility-first interactions.</p><div class="tags"><span class="tag">TensorFlow.js</span><span class="tag">COCO-SSD</span><span class="tag">JavaScript</span></div><div class="links"><a href="https://github.com/Ishushukla366/NeuralSight" target="_blank" rel="noopener noreferrer">GitHub -&gt;</a></div></div></article>
+      </div>
+    </section>
+
+    <section id="skills" class="reveal">
+      <div class="title"><span class="k">Core Strength</span><h2>Technical profile built for modern product teams.</h2><p>Balanced across frontend engineering, backend systems, data handling, and AI-oriented experimentation.</p></div>
+      <div class="skills">
+        <article class="panel"><h3 style="font-size:1.03rem">Technical Toolbox</h3><div class="sg">
+          <div><h4>Programming Languages</h4><div class="chips"><span class="chip2">Python</span><span class="chip2">C++</span><span class="chip2">JavaScript</span></div></div>
+          <div><h4>Web Development</h4><div class="chips"><span class="chip2">HTML & CSS</span><span class="chip2">React.js</span><span class="chip2">Tailwind CSS</span></div></div>
+          <div><h4>Backend & Database</h4><div class="chips"><span class="chip2">SQL (MySQL)</span><span class="chip2">MongoDB</span><span class="chip2">Supabase</span></div></div>
+          <div><h4>Data & AI</h4><div class="chips"><span class="chip2">Pandas / NumPy / Matplotlib</span><span class="chip2">Power BI</span></div></div>
+          <div><h4>Mobile Development</h4><div class="chips"><span class="chip2">Android Studio (Learning)</span></div></div>
+        </div></article>
+        <article class="panel"><h3 style="font-size:1.03rem">Execution Fit</h3><div class="fit"><div>Frontend modules with clean UX and responsive behavior</div><div>Data-backed dashboards and admin workflows</div><div>Database modeling and API integration layers</div><div>AI-assisted features for practical use cases</div></div><h3 style="font-size:1.03rem;margin-top:12px">Delivery Focus</h3><div class="dgrid"><article class="d"><h4>Product Mindset</h4><p>Build features with business outcomes and user adoption in mind.</p></article><article class="d"><h4>Code Quality</h4><p>Readable components and maintainable implementation patterns.</p></article><article class="d"><h4>Ownership</h4><p>Drive tasks from requirement through testing and handoff.</p></article><article class="d"><h4>Collaboration</h4><p>Strong teamwork, feedback cycles, and iterative improvement.</p></article></div></article>
+      </div>
+    </section>
+
+    <section id="journey" class="reveal">
+      <div class="title"><span class="k">Background</span><h2>Education, leadership, and continuous upskilling.</h2><p>A quick timeline recruiters can scan in under a minute.</p></div>
+      <div class="timeline">
+        <div class="linebg"></div><div class="line" id="line"></div>
+        <div class="tlist">
+          <article class="t main"><span class="node"></span><div class="th"><span class="tb">Jun 2023 - Jun 2026</span><span class="org">Bangalore University</span></div><h3>Bachelor of Computer Applications</h3><p>Built real-world AI and full-stack systems including college automation and accessibility applications.</p></article>
+          <article class="t"><span class="node"></span><div class="th"><span class="tb">2025</span><span class="org">Bangalore University</span></div><h3>President, Techie Tribe - BCA Club</h3><p>Led technical sessions impacting 100+ students and organized collaborative development initiatives.</p></article>
+          <article class="t muted"><span class="node"></span><div class="th"><span class="tb">Apr 2018 - Mar 2020</span><span class="org">M.D.J.V. School (CBSE)</span></div><h3>Higher Secondary Certification</h3><p>Developed strong problem-solving fundamentals in mathematics, computer science, and analytical thinking.</p></article>
+          <article class="t muted"><span class="node"></span><div class="th"><span class="tb">Apr 2016 - Mar 2018</span><span class="org">SR. DAV. School (CBSE)</span></div><h3>Secondary School Certification</h3><p>Built early discipline, communication, and technology interest that shaped my engineering path.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <div class="cred">
+        <article class="panel"><div class="cert-head"><h3 style="font-size:1.45rem">Certifications</h3><a class="cert-btn" href="https://drive.google.com/drive/folders/19-2kP5HBxE2mvfwpN9I47VFiCBX1Oiya?usp=sharing" target="_blank" rel="noopener noreferrer">View Certificates</a></div><div class="cl">
+          <article class="cc"><div class="ct"><span class="lb">ITC</span><div><p class="tt">Frontend Development - ITC Certification</p><p class="tm">ITC - 2025</p></div></div><div class="pr"><span class="p2">React</span><span class="p2">Node.js</span><span class="p2">Responsive UI</span></div></article>
+          <article class="cc"><div class="ct"><span class="lb">MDB</span><div><p class="tt">MongoDB Certification - Fundamentals & Vector Search</p><p class="tm">MongoDB - 2025</p></div></div><div class="pr"><span class="p2">NoSQL</span><span class="p2">Data Modeling</span><span class="p2">Vector Search</span></div></article>
+          <article class="cc"><div class="ct"><span class="lb">INF</span><div><p class="tt">Python Basics - Course Completion Certificate</p><p class="tm">Infosys Springboard - 2024</p></div></div><div class="pr"><span class="p2">Python Basics</span><span class="p2">Programming Fundamentals</span><span class="p2">Infosys Springboard</span></div></article>
+          <article class="cc"><div class="ct"><span class="lb">R</span><div><p class="tt">R Programming Workshop</p><p class="tm">Workshop Program - 2025</p></div></div><div class="pr"><span class="p2">Data Analysis</span><span class="p2">Statistics</span><span class="p2">Visualization</span></div></article>
+        </div></article>
+        <article class="panel"><h3 style="font-size:1.45rem">Leadership and Activities</h3><div class="cl">
+          <article class="cc"><div><p class="tt">President</p><p class="tm" style="text-transform:uppercase;letter-spacing:.12em;color:#0f766e">Techie Tribe - BCA Club</p></div><div class="ir"><p><span>Impact:</span> Coordinated student-led technical sessions and collaboration activities.</p><p><span>Outcome:</span> Improved peer learning participation and engineering culture.</p></div></article>
+          <article class="cc"><div><p class="tt">Participant</p><p class="tm" style="text-transform:uppercase;letter-spacing:.12em;color:#0f766e">Promptify Inter-College Participation</p></div><div class="ir"><p><span>Impact:</span> Practiced prompt engineering and AI interaction workflows.</p><p><span>Outcome:</span> Strengthened practical AI problem-solving in projects.</p></div></article>
+          <article class="cc"><div><p class="tt">Graphic Designer</p><p class="tm" style="text-transform:uppercase;letter-spacing:.12em;color:#0f766e">College and Club Design Support</p></div><div class="ir"><p><span>Impact:</span> Delivered posters, banners, and digital assets for events.</p><p><span>Outcome:</span> Improved communication quality and event visibility.</p></div></article>
+          <article class="cc"><div><p class="tt">Trainer</p><p class="tm" style="text-transform:uppercase;letter-spacing:.12em;color:#0f766e">Canva AI and Prompt Coding Programs</p></div><div class="ir"><p><span>Impact:</span> Conducted structured sessions for faculty and students.</p><p><span>Outcome:</span> Enabled practical AI tool adoption across teams.</p></div></article>
+        </div></article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact reveal">
+      <div class="glow"></div>
+      <div class="cb"><div class="ci">
+        <div><span class="k">Contact</span><h3>Available for Software Engineering and AI Roles.</h3><p>I am currently looking for opportunities in AI-focused development, full-stack engineering, and data-driven product work.</p><div class="avail"><span class="dot"></span>Open to Internships, Full-Time, and Remote</div></div>
+        <div class="side"><div class="btns"><a class="btn p" href="mailto:ishushukla366@gmail.com">ishushukla366@gmail.com</a><a class="btn o" href="https://github.com/Ishushukla366" target="_blank" rel="noopener noreferrer">GitHub</a><a class="btn o" href="https://www.linkedin.com/in/ishu-shukla-6a498a234" target="_blank" rel="noopener noreferrer">LinkedIn</a></div><div class="info"><div><span>Location:</span> Bangalore, India</div><div><span>Availability:</span> Immediate Joiner</div><div><span>Graduation:</span> BCA - 2026</div></div></div>
+      </div></div>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="yr"></span> Ishu Shukla. All rights reserved.</footer>
+
+  <script>
+    const menuBtn = document.getElementById("menu");
+    const mobile = document.getElementById("mobile");
+    menuBtn.addEventListener("click", () => {
+      const open = mobile.style.display === "block";
+      mobile.style.display = open ? "none" : "block";
+      menuBtn.textContent = open ? "\u2630" : "\u2715";
+    });
+    mobile.querySelectorAll("a").forEach(a => a.addEventListener("click", () => { mobile.style.display = "none"; menuBtn.textContent = "\u2630"; }));
+
+    const revealObs = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add("on"); });
+    }, { threshold: 0.15 });
+    document.querySelectorAll(".reveal").forEach(el => revealObs.observe(el));
+
+    const line = document.getElementById("line");
+    const journey = document.getElementById("journey");
+    const lineObs = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) line.classList.add("on"); });
+    }, { threshold: 0.25 });
+    lineObs.observe(journey);
+
+    const nodeObs = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add("on"); });
+    }, { threshold: 0.5 });
+    document.querySelectorAll(".node").forEach(n => nodeObs.observe(n));
+
+    document.getElementById("yr").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
